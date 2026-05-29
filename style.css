@@ -216,7 +216,7 @@ nav{
   gap:80px;
   align-items:center;
 
-  padding-top:120px;
+  padding-top:10px;
 }
 
 .hero-tag{
@@ -659,15 +659,15 @@ nav{
 
 footer{
   background:#0d1526;
-
+  
   padding-top:70px;
 }
 
 .footer-grid{
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:40px;
-
+  gap:20px;
+  /* border:2px solid red; */
   padding-bottom:50px;
 }
 
